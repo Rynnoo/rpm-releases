@@ -1117,6 +1117,49 @@
         "accent": "#CB5A36",
         "mark": "UP"
       }
+    },
+    {
+      "id": "nsmbw-rng-tracker",
+      "name": "NSMBW RNG Tracker",
+      "description": "Tracks NSMBW RNG from your capture and plans splits around it.",
+      "kind": "application",
+      "groupId": null,
+      "release": {
+        "updateKind": "",
+        "fileInventory": {},
+        "bundledComponents": [],
+        "practice": null,
+        "format": "zip",
+        "entryPoint": "NSMBW RNG Tracker.exe",
+        "preservePaths": [],
+        "version": "1.1.0",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261206-235054-2aca8f2a/nsmbw-rng-tracker-NSMBW-RNG-Tracker-local.zip",
+        "fileName": "NSMBW-RNG-Tracker-local.zip",
+        "sha256": "8E9939CB9349E2B0677B23A14A241DCE9FF54BF79DD30B51EFEA313D623202A8",
+        "sizeBytes": 6753054,
+        "notes": "",
+        "publishedAt": "2026-12-06T23:50:54.2476483+00:00",
+        "companionInstaller": null
+      },
+      "details": {
+        "iconPng": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAA2DSURBVHhe7Ztpc1NXtoY3hOAZMKShm4BDkvszbg9fOpVf0B/odGgHiDF41CxZkyVLtjEmQ\u002BU2pJvQfUm66l7ulw4dBuNBsuXZxhM2YMRgN00SjA2eJcuS31trn3OkI9kg48JVELyrHs7kqr3fd629lnRKMLY21sbaWBtr4xUeubm5CWr1R2kWS/4WnU6X/vKRnZ6dvTd979696dnZ2em6bLrOfuJ1fn7\u002BFrVanUa6LRbLeqbXq3\u002BpVSsO6LVKo9Ggsxh0KotO83JAa9WoFJaCvBxLXs4hi6Igx6JRFfDj4uvD/FyrLjTqNaqDRVrlr9TqIzuZTltYrlUrmtXKghG9VjWmURWMqZX5Lw20Xr1WPVak147x9asV/Fik10RdGw3aMVORbkyjKhzRqhUtOk3BUb268NdMr1G06jTKgF6rgkGngl6jhO4lQKsuhFqZB6NBi88\u002BrcRXp77E8cqjsJqLcPzYUZz6y8mo669O/RlffP4pTEU6qJX5AbWqoM1oUB9gBq1qpMxpR6nDBoe9GA679aXAXmyGxWxARbkTZ8/\u002BD6qrL\u002BPv35zBZ59U8mNV1aWoa3r\u002Bf2f/F5UV5bBbTWTgQ51GYWKmIt3M37/5b1y6eB7Vl6twueoSqi5deOGh9Z7/7hxqa6rR19eLO3fuoLu7C/VuF7q7unD79u2o67tDdzEw0I/a6ss487fTMBp0s/m52Q5WbDGNu\u002BpqMDr6EDMzM5iensbk5CSmpqYwvQR0n55PTExgYmKcH6cmJzA7NQHfk5h\u002BftA805PC3OPj45ikuWdnMTc3B5/PxzXQcS4gXJMeeh4IBDhjo6Nw19Wg2GycOHjgjzZmLzaPtbY0YWFhAa/CWAiF0N7WAnux5VHmvt9bmc1qGmtqbOBuSYOcItfIvVgkN0OhEDctFFqAbz6ESX8Qj31BPFopsxLzsnPpOsKEP8jno3mF\u002BUPw\u002B/18bTxrxaOElB1SgP0\u002BH5qbPLBZzY/2Z/5BMMDT4OapI4ifx/DwMNrb2\u002BFyuRZB9\u002Bn5nM\u002BHYDCEmbl5dNyfxunecZS1jKG0mRhFacsoylpGhfMwDyM0PYHGkSicjSNweIgHcHoe4FTXGNrvTWHGH\u002BDzB/y\u002BZa2XgkaDDGn01C82gB7QILcGBgZw7tw5fP311zhz5kwYuqb79HzOR3\u002B/gHHfPE73Psb7Z\u002B9jz8lhvH1yGO\u002BcHMK7Xw7hP74cwrt0foK4i3dP3InwJ4nbnHck/usW3vkiwttfeLHncy8yPr\u002BJjM9u4rffDOHUlVE8nhUEBfyzy1qv3z/H/54yfUkDIhkQ4I61tbVxB\u002Bvq6sLQNd2n58E5PzdgbCbAo7vn5BBYiRfM6QUr84KVi9A53XPeBHMOCpQOgjmIGxFKROzXBWzXwIqvgdkGwKwDYJZ\u002BMONV7P50EI6GHzE6TYIWEAz4l7Xeubk4GUB7hwbf02L1lO8lCbrP60VoHkAQD6f8cDaNYs\u002BJu1xkwlEv0ipvIa2Sjl6kHfMircKL1Iqb0RwdRGr5jUWklBHXkVJ6DSnOCK/bB8DMV7H7\u002BCDs7h8xMkkBCPF1LGe9VCtozExPP92AZTeDhSA3YIQb8BBv/\u002BkONyD1mBfbPrmFbZ94se24SKUXWytvctKJY8Qg0ituYKucozeQzrmO9HKRsmucZAcZ0Ifdx2/A7voBDyapaIfEdcQfUhGMa4CUAdJnglg3pT4rZECIZwAVL9q/lN4U3a3HRcHH5Axi67EbXLQgUiZWElwWEbxFonSAk1zSD2bqRcbx69EGiBkQb71xM\u002BBZuwDtPdqDtBfJACpktJcptXmkKcpkRsWgLMoysbGQ8FJiAOnOAWwuFXH2c5LtV8GMPciovMYNIONp/pBYA\u002BKt97l3gXm/8Pe8CDaO8OrNSq7zfUzRTq8YRPpRQhblZUR6i3MAWxz92Oy4GkVScR\u002BYoRsZxwZQ4vpeLIJAcM63rPWuQhegFBQzgAz4wssrdmrZdR5tKcW3lF8XBNJRtqd5pEv7eZS5aGc/ZzOJLyH6okiy9oLpupBR0Y\u002BSuu8XZUC89a5SFxBqAH1AefvzQTBrP6/YQlrTUYquHCnSJFiMcMkS2Puw2d4bJtHSA6a9gt3lV2GvvY8HE9E1IN5649aAlXUBmQGf3eC9OsVBkR1AeplAOK3D9GOL46qIEN1N9giC8D5sthE9AsU9SDB3g2k6sausD/YamQEvQhdwNvyIPZ/e4H2aqrWUzlE4BCLRjcDF23o5m0U2FRM92GTtxiZLNxKMXWDqDuwq7YW95t\u002BiAQsvRhdw1v\u002BItz65DmbqQ5JdSGtJsDzS4WjLhHKxXDCJFZGfW7qxydyFhKIrYKp27HIKBjzkH4TwYnQBh/sHvFV5DayoB0mUulH7moT3YpNdRB5dOWKk02IxdyHNdAUJhk4wZRt2OXpgr76H0akXqAs4XD/grWPXwAw9vF2F09xGESfhPdhkExEFp1l7kGYhukXxXZw0wtyFVNMVpJoE8YIBHWCKVuwq6eYGxGZAvPWuXheY9MHh\u002Bh57KgbA9N28XfF9LaV1LCTWKkVXjLD5SjQk3tgZxUZ9O1hhC3bZu2C7/K9IDQjOc1H0loreEMVC9\u002Bk5fXWm8cQasOIuwA24jz1H\u002B3mfTrJQpHuRJkZZ2McR4XxPh1NbFG/qjIaL7uCkFAls1LWDFTRjl\u002B0KbFUyA0Lzcd9mSS9OaMQ14Jm7ABlQdx9vlV/lbSqRRFGERYQiJkVahpjaguAOpBYtTYqhnfO6pg0srwlvFnfCdmk4yoD5\u002BXkEg0EuMha6T8/jGrDiLjA1h5K6\u002B8ggA9SdSDTSPqYUj\u002BznsGCjJJrOhUiT\u002BDRRJJEaQ4q\u002BDSm6VmxQtYLlNGKntQO2i9EGSC88n0ZcA1bcBaYDKKm9j4yyPjBVB29XkX3diVSTCKV1ERETZRJKImPRiWhbkaJpwQZlM9gRD3Za2lF8cQgPJoQ3Ulh4TgasrAtAyAAyoLQXTNmOjQbaxzGpLdvLgmBZlOlcjDKJTSbEc0l8iroZGxRNYIcbsNPctjoGxNaA2P2/dBdYEGpAzb\u002BR4ezhbYqqNS9gXGwEIcVjohuGxLZwsclhmgXUzUhWNWNDYSNYdj12mlpRfOHu6hkQp6BGBu8CCxjhBtxDhqObtymq1uHiJUVaL\u002B5lvRBdHmVCI0VaEJ\u002BiFsWrm5GkbkKSqgnJhLIJGwo8YIdc2GlcZQOerQsIBpRU/wu77VfA8puxUdsWKV7y/SwKTZbgQgWxi1A1IUnZiCRFhNfyGsCy6vCLohYUn7\u002BDB\u002BNCDXpuBqysC1AN8KOkehi7bZ1geY14naIq7WmKNkH3KMLyFBdTO0mERzoccVF4YSMSCz2c13LrwT6uxS8MzatjwMq7wBxKLg9jV3EHWK4HG0gMpbTIEyMtpnZSmEYkKT1IUogUepBU4EFiQQNnfY4b7EAtfq5rgvW72zIDgovELkVcA1beBfzcgDetHWA5DdhAYkigvIjJBMujHI60ohGJCop0AxctiKfzBiTm1yMxrx7rjrjA9tdgh7ZxdQyIrQGx\u002B/9JXWBkwgd71TDetHSAHWng7YqKl4QkWNjTsgiHI93A4ZHOl1OPxHw3EvPcSMx1Y112HVhmNXZoPLD\u002B89bqGfDMXUAywNwOdrietyseWSVFVThGxItiJQrqI5DovHokiHDheS4k5rqQmOPCukO1YPuqsEPVAOs57\u002BoZ8MxdgAy4NISdpjawQ25syPcgWdzLUgETkERL0SahbhEhzUl0Qq4rmpw6zrqsGrAPL2G7sh6Wb1fBgJV2AfpebrtwFz8vagX72MXblVTEEqUiRmILRHhqS2IjUJon5gpiE47UYaNIwpFaDvu4GuyDi3ij0A3zP1bBgGfuArKPwsXn72KHvhlsfy1Ythvrc928anOOuLD\u002BsAvrDteFWU9k12L9oVqe2gI1AlnVWEdio7gMllkFtvcCthW4VseAZ\u002B4C0ucAyoDzd7Bd2wT2YTVYZg2v1mE\u002Bqgb7iARcBvujnCqwfZcEPpS4KPCHWC6A7T0P9rvvuAGrsgUiNSC0rDcsC0F6xbSAR1M\u002BfNlwD7863oXtmka8oW7EzzQebNd4sEPr4VWbo27gBUxiu6oe21VubFcugSLCzxRubFO4uPA3Clz4z/J2nHANYWxS/Cj8vL4Oy4vgst6wBOklQxBTs3603H6Ek/X3YP3uDsznbsP8z1uwxGA9F8HC8Qp8\u002B3TM33ph\u002BsdNmIlvvTjhGkbLrTE\u002BL80fml8sdimeZsDj2N8IxdHPn5MJRJAyZi6I8dkARqcDvCasJuMzAT4fzSusYfFboKWQhuw3QuMHPvrARgbMdLS3UjK9MqOzow12q3l2f\u002BYH/HeCI/Q7wcePHyEQmIPf5\u002BdpsmxmpuGbnUHAP8O/H6w29Jsgmo/mXbSWp0CRJ33jjx/B7aqFzWp6uD9zn4mZjfq201/9eZ5utrU2o7mpke\u002BRnxqU9qSPdP719F/mzUZDe07WgYNMr1VXWIyGVnLEWWJ7RD8gpALxU4N0kT7SaTYVtZFuNf1anP7JOrg/62DmPnPWwUzrwcx9VqqOPzVIF\u002BnbTzqzDmYplfm/sVgsO/n/GHn//fc3vffee1tfFUgv6T579uxrsf\u002BDZm2sjbWxNtbG2niFxv8DIdIKeRsf4jkAAAAASUVORK5CYII=",
+        "category": "Practice \u0026 emulation",
+        "shortName": "RNG Tracker",
+        "versionLabel": "1.1.0",
+        "summary": "Reads NSMBW RNG from your capture feed with an on-device model, with autosplits and split plans.",
+        "features": [
+          "Live RNG tracking from capture.",
+          "Autosplit settings and split plans.",
+          "Trainable on-device model."
+        ],
+        "setup": [
+          "Requires the .NET 8 Desktop Runtime (x64); the launcher offers the download if it is missing.",
+          "Your settings, calibration, model and logs stay in %LOCALAPPDATA%\\NSMBW RNG Tracker and are never touched by updates.",
+          "Close the tracker before updating."
+        ],
+        "accent": "#7A5FA0",
+        "mark": "RNG"
+      }
     }
   ]
 }
