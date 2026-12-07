@@ -1,8 +1,8 @@
 {
   "edition": "developer",
-  "url": "https://github.com/Rynnoo/rpm-releases/releases/download/launcher-v1.0.20/RPM-Developer.exe",
-  "sha256": "4641b1846040d8b8f35531b343bb2c3307a1d8d09466cc18ad2697bfcb051618",
-  "version": "1.0.20",
+  "url": "https://github.com/Rynnoo/rpm-releases/releases/download/launcher-v1.0.21/RPM-Developer.exe",
+  "sha256": "7e2b43771c9bdec10ecc223c874e2ebd79588eaa29908516c87d069edc09a273",
+  "version": "1.0.21",
   "schemaVersion": 1,
-  "sizeBytes": 73667064
+  "sizeBytes": 73697023
 }
