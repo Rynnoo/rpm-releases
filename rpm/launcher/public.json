@@ -1,8 +1,8 @@
 {
-  "edition": "public",
-  "url": "https://github.com/Rynnoo/rpm-releases/releases/download/launcher-v1.0.21/RPM-Public.exe",
-  "sha256": "d9d496912231fe883a102d4b7987af121aad754a898bccaeb455fc4db10fec8a",
-  "version": "1.0.21",
-  "schemaVersion": 1,
-  "sizeBytes": 73697023
+    "version":  "1.0.22",
+    "sha256":  "eca18598975212fc5e60c8e5164c708043d953b0c3e2c28d4e3d2f7661669b34",
+    "sizeBytes":  73745962,
+    "edition":  "public",
+    "schemaVersion":  1,
+    "url":  "https://github.com/Rynnoo/rpm-releases/releases/download/launcher-v1.0.22/RPM-Public.exe"
 }
