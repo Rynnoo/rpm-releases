@@ -776,7 +776,7 @@
           "Components/LiveSplit.Delta.dll": "AAC84AA56461A3EC5AAF821E421CFC9690483509AB1AA0FB141E5A926D024309",
           "Components/LiveSplit.DetailedTimer.dll": "13E9C0BCE5D806AC0BF885333E18C1C2806B2562646D90C2D6068922E8CB80CE",
           "Components/LiveSplit.Graph.dll": "BC7C28F05EC3CD6C17E8648BF0687F0ED243E816978AF2B091A9104AC9689828",
-          "Components/LiveSplit.HeartRate.dll": "98B77F9709A3D2F7109C7382C24FD4426E5E3B9AD52B00E424936D5EF6DB50FB",
+          "Components/LiveSplit.HeartRate.dll": "ACDF4B767DDCF27482FCAB10784BE07E4078F99D6DF0129360707031C05A1383",
           "Components/LiveSplit.HotkeyIndicator.dll": "2182358AFEB89C3B30120B9EF3C25E9C160B0CCC1DC55B4200AE86C1706C2BB1",
           "Components/LiveSplit.ManualGameTime.dll": "D02F8B611934E2BC66CA85CD5B066B8B85507D4485AD894FEDC0099795DC7454",
           "Components/LiveSplit.PacePlacement.dll": "031801FD421D2F101AAAE692996CBCD72611D6A6CB820185CC3425175015EB02",
@@ -907,13 +907,13 @@
           "LiveSplit.AutoSplitters.xml"
         ],
         "runtime": "",
-        "version": "1.0.59",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261227-234702-028277a8/livesplit-custom-LiveSplit-Custom-1.0.59.zip",
-        "fileName": "LiveSplit-Custom-1.0.59.zip",
-        "sha256": "8A6A332321B5C923D76761E79D448B4141C6691C5B0D0F29CDCBDD1268963F2B",
-        "sizeBytes": 17127847,
+        "version": "1.0.60",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261228-000953-760d1d28/livesplit-custom-LiveSplit-Custom-1.0.60.zip",
+        "fileName": "LiveSplit-Custom-1.0.60.zip",
+        "sha256": "77236D1ED24D0531A248B162AC66EBFD7210E375D01831BBDF94F702AFBAE0AA",
+        "sizeBytes": 17134391,
         "notes": "Detected local build 1.0.0. Review this release before publishing.",
-        "publishedAt": "2026-12-27T23:47:02.2526849+00:00",
+        "publishedAt": "2026-12-28T00:09:53.8078707+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -921,7 +921,7 @@
         "iconPng": "",
         "category": "Timing \u0026 splits",
         "shortName": "LiveSplit Custom",
-        "versionLabel": "1.0.59",
+        "versionLabel": "1.0.60",
         "summary": "Your custom LiveSplit core, with its components included. RPM checks for published updates automatically.",
         "features": [
           "Complete portable LiveSplit installation",
@@ -945,7 +945,7 @@
       "release": {
         "updateKind": "component",
         "fileInventory": {
-          "Components/LiveSplit.HeartRate.dll": "98B77F9709A3D2F7109C7382C24FD4426E5E3B9AD52B00E424936D5EF6DB50FB"
+          "Components/LiveSplit.HeartRate.dll": "ACDF4B767DDCF27482FCAB10784BE07E4078F99D6DF0129360707031C05A1383"
         },
         "bundledComponents": [],
         "practice": null,
@@ -960,13 +960,13 @@
           "LiveSplit.AutoSplitters.xml"
         ],
         "runtime": "",
-        "version": "0.0.3",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261227-234702-028277a8/livesplit-heartrate-LiveSplit.HeartRate-0.0.3.zip",
-        "fileName": "LiveSplit.HeartRate-0.0.3.zip",
-        "sha256": "80B173C18350EA072630E52734FF371D279CAF1519C9E619BE6D72FBBB3B9465",
-        "sizeBytes": 38169,
+        "version": "0.0.4",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261228-000953-760d1d28/livesplit-heartrate-LiveSplit.HeartRate-0.0.4.zip",
+        "fileName": "LiveSplit.HeartRate-0.0.4.zip",
+        "sha256": "3B805902AE84C317A2DACB92DD132CCFB30CB7BE796ACD41A84A8F30BCEC6FEF",
+        "sizeBytes": 44713,
         "notes": "",
-        "publishedAt": "2026-12-27T23:47:02.2691945+00:00",
+        "publishedAt": "2026-12-28T00:09:53.8234279+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -974,7 +974,7 @@
         "iconPng": "",
         "category": "Timing \u0026 splits",
         "shortName": "",
-        "versionLabel": "0.0.3",
+        "versionLabel": "0.0.4",
         "summary": "",
         "features": [],
         "setup": [],
