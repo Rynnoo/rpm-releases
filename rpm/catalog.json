@@ -561,54 +561,6 @@
       }
     },
     {
-      "id": "usamune-practice",
-      "name": "Usamune Practice",
-      "description": "SM64 practice ROM patch",
-      "kind": "practiceRom",
-      "groupId": null,
-      "release": {
-        "updateKind": "",
-        "fileInventory": {},
-        "bundledComponents": [],
-        "practice": {
-          "patch_format": "BPS1",
-          "source_byte_order": "z64",
-          "version": 155,
-          "source_sha256": "9cf7a80db321b07a8d461fe536c02c87b7412433953891cdec9191bfad2db317",
-          "output_sha256": "de05a24f21d002021827703e8cb15a5edfe84546670f7298ba91ae1707044886",
-          "output_filename": "SM64_USAMUNE_Practice.z64",
-          "patch_file": "Usamune_Practice_v155_JP.bps",
-          "save_file": "SM64_USAMUNE_Practice.sav",
-          "save_size_bytes": 131072,
-          "semanticVersion": "0.0.155"
-        },
-        "format": "singleFile",
-        "entryPoint": "",
-        "preservePaths": [],
-        "runtime": "",
-        "version": "0.0.155",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261227-170553-fd044bfe/usamune-practice-Usamune_Practice_v155_JP.bps",
-        "fileName": "Usamune_Practice_v155_JP.bps",
-        "sha256": "FF00CFBB8DFEC95AEA870FC221DE75626EAD3D7DD76FC52B5350142BEF5E4F60",
-        "sizeBytes": 638587,
-        "notes": "",
-        "publishedAt": "2026-12-27T17:05:53.6679835+00:00",
-        "companionInstaller": null,
-        "encryption": null
-      },
-      "details": {
-        "iconPng": "",
-        "category": "SM64 / Practice ROM",
-        "shortName": "Usamune Practice",
-        "versionLabel": "v155",
-        "summary": "",
-        "features": [],
-        "setup": [],
-        "accent": "#CB5A36",
-        "mark": "UP"
-      }
-    },
-    {
       "id": "livesplit-heartrate",
       "name": "livesplit-heartrate",
       "description": "Updates only the listed LiveSplit files; preserves your layouts, splits and settings.",
@@ -1032,6 +984,54 @@
         ],
         "accent": "#CB5A36",
         "mark": "AS"
+      }
+    },
+    {
+      "id": "usamune-practice",
+      "name": "Usamune Practice",
+      "description": "SM64 practice ROM patch",
+      "kind": "practiceRom",
+      "groupId": null,
+      "release": {
+        "updateKind": "",
+        "fileInventory": {},
+        "bundledComponents": [],
+        "practice": {
+          "patch_format": "BPS1",
+          "source_byte_order": "z64",
+          "version": 156,
+          "source_sha256": "9cf7a80db321b07a8d461fe536c02c87b7412433953891cdec9191bfad2db317",
+          "output_sha256": "a44bf647ff58cb4a5926027ff2889182a1af8c6bc6ded3ce62d141e848b679fe",
+          "output_filename": "SM64_USAMUNE_Practice.z64",
+          "patch_file": "Usamune_Practice_v156_JP.bps",
+          "save_file": "SM64_USAMUNE_Practice.sav",
+          "save_size_bytes": 131072,
+          "semanticVersion": "0.0.156"
+        },
+        "format": "singleFile",
+        "entryPoint": "",
+        "preservePaths": [],
+        "runtime": "",
+        "version": "0.0.156",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261230-014537-c5b9d146/usamune-practice-Usamune_Practice_v156_JP.bps",
+        "fileName": "Usamune_Practice_v156_JP.bps",
+        "sha256": "E7DF4F5BF414ADD5800FE196B3202EA9D7DD30D092FA94FC25049D0656594D25",
+        "sizeBytes": 639720,
+        "notes": "",
+        "publishedAt": "2026-12-30T01:45:37.6722413+00:00",
+        "companionInstaller": null,
+        "encryption": null
+      },
+      "details": {
+        "iconPng": "",
+        "category": "SM64 / Practice ROM",
+        "shortName": "Usamune Practice",
+        "versionLabel": "v156",
+        "summary": "",
+        "features": [],
+        "setup": [],
+        "accent": "#CB5A36",
+        "mark": "UP"
       }
     }
   ],
