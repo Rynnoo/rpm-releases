@@ -92,47 +92,6 @@
       }
     },
     {
-      "id": "livesplit-randomlayoutgenerator",
-      "name": "Random Layout Generator",
-      "description": "Generate a new visual theme for your LiveSplit layout.",
-      "kind": "liveSplitPlugin",
-      "groupId": "livesplit",
-      "release": {
-        "updateKind": "",
-        "fileInventory": {},
-        "bundledComponents": [],
-        "practice": null,
-        "format": "singleFile",
-        "entryPoint": "",
-        "preservePaths": [],
-        "runtime": "",
-        "version": "0.0.7",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/raip-20260913-180515-5eee4af8/livesplit-randomlayoutgenerator-LiveSplit.RandomLayoutGenerator.dll",
-        "fileName": "LiveSplit.RandomLayoutGenerator.dll",
-        "sha256": "F16817005E0FBE4E8179757B12C155BE0F75EFC2C81AB74FDCD13409AC7A01BB",
-        "sizeBytes": 50688,
-        "notes": "Canonical release: v007-consistent-comparisons-unclipped-options. Imported checksum matches current-plugins.json.",
-        "publishedAt": "2026-09-13T14:05:15.018068-04:00",
-        "companionInstaller": null,
-        "encryption": null
-      },
-      "details": {
-        "iconPng": "",
-        "category": "Layout \u0026 appearance",
-        "shortName": "Random Layout Generator",
-        "versionLabel": "v7",
-        "summary": "Changes visual styling without changing splits, comparisons or timing behavior.",
-        "features": [],
-        "setup": [
-          "Close LiveSplit before installing or updating this component.",
-          "Choose the folder containing LiveSplit.exe in Settings. RPM installs only this DLL into Components.",
-          "Add the component from the LiveSplit Edit Layout menu. Existing untracked DLLs are preserved; back them up before replacing them."
-        ],
-        "accent": "#66725B",
-        "mark": "RL"
-      }
-    },
-    {
       "id": "livesplit-sessionattemptsubsplits",
       "name": "Session Attempt Subsplits",
       "description": "See how many session attempts reached each split.",
@@ -262,156 +221,6 @@
         ],
         "accent": "#9D7043",
         "mark": "RT"
-      }
-    },
-    {
-      "id": "livesplit-segmentedbpt",
-      "name": "Segmented BPT",
-      "description": "A custom segmented best-possible-time component.",
-      "kind": "liveSplitPlugin",
-      "groupId": "livesplit",
-      "release": {
-        "updateKind": "component",
-        "fileInventory": {
-          "Components/LiveSplit.SegmentedBPT.dll": "A048AEAB3DFAB3071B1CF0B96683963E8B101A6ACB328843F993BD02EC14DDC1"
-        },
-        "bundledComponents": [],
-        "practice": null,
-        "format": "liveSplitOverlay",
-        "entryPoint": "",
-        "preservePaths": [
-          "settings.cfg",
-          "Splits",
-          "Layouts",
-          "Backups",
-          "Components/ACT.Settings.xml",
-          "LiveSplit.AutoSplitters.xml"
-        ],
-        "runtime": "",
-        "version": "0.0.6",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261224-043150-ec26aad8/livesplit-segmentedbpt-LiveSplit.SegmentedBPT-0.0.6.zip",
-        "fileName": "LiveSplit.SegmentedBPT-0.0.6.zip",
-        "sha256": "23E9FD0A3495412631192FB773FAE676FAAA673D52D48DA6547548619244A749",
-        "sizeBytes": 28059,
-        "notes": "Canonical release: v005-fix-popout-open-and-clipping. Imported checksum matches current-plugins.json.",
-        "publishedAt": "2026-12-24T04:31:50.3576057+00:00",
-        "companionInstaller": null,
-        "encryption": null
-      },
-      "details": {
-        "iconPng": "",
-        "category": "Timing \u0026 splits",
-        "shortName": "Segmented BPT",
-        "versionLabel": "0.0.6",
-        "summary": "Includes the pop-out and clipping fixes from its latest release.",
-        "features": [],
-        "setup": [
-          "Close LiveSplit before installing or updating this component.",
-          "Choose the folder containing LiveSplit.exe in Settings. RAIP installs only this DLL into Components.",
-          "Add the component from the LiveSplit Edit Layout menu. Existing untracked DLLs are preserved; back them up before replacing them."
-        ],
-        "accent": "#66725B",
-        "mark": "BP"
-      }
-    },
-    {
-      "id": "livesplit-theorycomparisongenerator",
-      "name": "Theory Comparison Generator",
-      "description": "Build theory comparisons for your split file.",
-      "kind": "liveSplitPlugin",
-      "groupId": "livesplit",
-      "release": {
-        "updateKind": "component",
-        "fileInventory": {
-          "Components/LiveSplit.TheoryComparisonGenerator.dll": "17881A19508505AB8C9F55848F439CB1A2DC71134EE032F56F13D4A7216046BC"
-        },
-        "bundledComponents": [],
-        "practice": null,
-        "format": "liveSplitOverlay",
-        "entryPoint": "",
-        "preservePaths": [
-          "settings.cfg",
-          "Splits",
-          "Layouts",
-          "Backups",
-          "Components/ACT.Settings.xml",
-          "LiveSplit.AutoSplitters.xml"
-        ],
-        "runtime": "",
-        "version": "0.0.2",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261224-043150-ec26aad8/livesplit-theorycomparisongenerator-LiveSplit.TheoryComparisonGenerator-0.0.2.zip",
-        "fileName": "LiveSplit.TheoryComparisonGenerator-0.0.2.zip",
-        "sha256": "D19D9F79B92B42C55F2E02BF1A8101542407D938622002DFD6AB75BD30CCE378",
-        "sizeBytes": 20937,
-        "notes": "Canonical release: v001-even-allocation-button. Imported checksum matches current-plugins.json.",
-        "publishedAt": "2026-12-24T04:31:50.382917+00:00",
-        "companionInstaller": null,
-        "encryption": null
-      },
-      "details": {
-        "iconPng": "",
-        "category": "Timing \u0026 splits",
-        "shortName": "Theory Comparison Generator",
-        "versionLabel": "0.0.2",
-        "summary": "Latest release includes the even-allocation button.",
-        "features": [],
-        "setup": [
-          "Close LiveSplit before installing or updating this component.",
-          "Choose the folder containing LiveSplit.exe in Settings. RAIP installs only this DLL into Components.",
-          "Add the component from the LiveSplit Edit Layout menu. Existing untracked DLLs are preserved; back them up before replacing them."
-        ],
-        "accent": "#66725B",
-        "mark": "TC"
-      }
-    },
-    {
-      "id": "livesplit-weegeeseparator",
-      "name": "Weegee Separator",
-      "description": "An animated separator for your LiveSplit layout.",
-      "kind": "liveSplitPlugin",
-      "groupId": "livesplit",
-      "release": {
-        "updateKind": "component",
-        "fileInventory": {
-          "Components/LiveSplit.WeegeeSeparator.dll": "3C3E378E9E2C39EFA5EA39D8E2D9226BB2E8F84B9A5B3475415579B6DD6D2A88"
-        },
-        "bundledComponents": [],
-        "practice": null,
-        "format": "liveSplitOverlay",
-        "entryPoint": "",
-        "preservePaths": [
-          "settings.cfg",
-          "Splits",
-          "Layouts",
-          "Backups",
-          "Components/ACT.Settings.xml",
-          "LiveSplit.AutoSplitters.xml"
-        ],
-        "runtime": "",
-        "version": "0.0.17",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261224-043150-ec26aad8/livesplit-weegeeseparator-LiveSplit.WeegeeSeparator-0.0.17.zip",
-        "fileName": "LiveSplit.WeegeeSeparator-0.0.17.zip",
-        "sha256": "4E2D88B776F5FE2A76F039C46BC0B0557EA56EC736238BF311B0B24EF4A1595A",
-        "sizeBytes": 11678,
-        "notes": "Canonical release: v016-v015-cross-component-phase-sync. Imported checksum matches current-plugins.json.",
-        "publishedAt": "2026-12-24T04:31:50.3952807+00:00",
-        "companionInstaller": null,
-        "encryption": null
-      },
-      "details": {
-        "iconPng": "",
-        "category": "Layout \u0026 appearance",
-        "shortName": "Weegee Separator",
-        "versionLabel": "0.0.17",
-        "summary": "Gradient, wave and outline options, with cross-component phase synchronization.",
-        "features": [],
-        "setup": [
-          "Close LiveSplit before installing or updating this component.",
-          "Choose the folder containing LiveSplit.exe in Settings. RAIP installs only this DLL into Components.",
-          "Add the component from the LiveSplit Edit Layout menu. Existing untracked DLLs are preserved; back them up before replacing them."
-        ],
-        "accent": "#66725B",
-        "mark": "WS"
       }
     },
     {
@@ -666,8 +475,8 @@
           "Components/LiveSplit.AutoSplitIntegration.dll": "3EFCD8E3F4B96D939FF1110AB662AF85E793C6C464E2029A0F3B60C603A2CBE1",
           "Components/LiveSplit.AutoSplittingRuntime.dll": "6AF8294FEC1A2FC8C6F97CC12B7AA249869492EE85D78A8305FFAC4961A4556C",
           "Components/LiveSplit.BestPace.dll": "56143B576EE00BB2D2E1366409CFEC8639B9E9F3419E0E1CC72428516507FD50",
-          "Components/LiveSplit.BetterSubsplitLabels.dll": "FC9CD64BD92FCF6F53D0BFDB96BB2C566BAA9E9754882801EF92C2A2E627CF14",
-          "Components/LiveSplit.BetterSubsplits.dll": "5F0587C0E12713A2973E159E8EC96C17208E8F170EFF6BA6D836CA75C06029B2",
+          "Components/LiveSplit.BetterSubsplitLabels.dll": "FA5512C5A262DD51E1EAAE570E5182A9B1CA857F98BCF0233561EF7ACDC66FA2",
+          "Components/LiveSplit.BetterSubsplits.dll": "524A64445D5F26F22E3EB91615B5A4DF223DBD0D7A5A2DD945709859679A0109",
           "Components/LiveSplit.BlankSpace.dll": "BE3A3BDF5BEB2BB1E3527EDA4CA8C7B0F0746A71BAC143557AC2D1D05DF18132",
           "Components/LiveSplit.ComparisonTime.dll": "D1F57D7DB26764A9763A37922817148284C185D3DBC67FEA9D8FB8865418A6B7",
           "Components/LiveSplit.Counter.dll": "65BF8A867277E9635E2780248D454F48D99119F022BE8204DD3F3C237052F0E4",
@@ -679,32 +488,32 @@
           "Components/LiveSplit.HotkeyIndicator.dll": "2182358AFEB89C3B30120B9EF3C25E9C160B0CCC1DC55B4200AE86C1706C2BB1",
           "Components/LiveSplit.ManualGameTime.dll": "D02F8B611934E2BC66CA85CD5B066B8B85507D4485AD894FEDC0099795DC7454",
           "Components/LiveSplit.PacePlacement.dll": "031801FD421D2F101AAAE692996CBCD72611D6A6CB820185CC3425175015EB02",
-          "Components/LiveSplit.PossibleTimeSave.dll": "F6E48EB2891F4C5C6F9810BA1FF653A89634581DD484EFE1A5CAEDA934E7BA31",
-          "Components/LiveSplit.PreviousSegment.dll": "CC12C4372C2FF4B907E55E5AC4B71B441F11D2EBB09709316D4BA19C8FCDD230",
+          "Components/LiveSplit.PossibleTimeSave.dll": "DF798F3C40488D7E9D7E3524D7FB244DEEA37CE612BA58D4D7E8B6096319F99B",
+          "Components/LiveSplit.PreviousSegment.dll": "80C545B6B8F79D14246E19B5BBB2AD0534D9859EC5DCEE9833F20058250D5DF4",
           "Components/LiveSplit.Racetime.dll": "F659636C47D410FA0BA4114D83DF23FD0C7F394B8F705625DD6EA3501B476E78",
-          "Components/LiveSplit.RandomLayoutGenerator.dll": "F16817005E0FBE4E8179757B12C155BE0F75EFC2C81AB74FDCD13409AC7A01BB",
-          "Components/LiveSplit.RunPrediction.dll": "9B38CD3EB1BFD1F9559D892C1FC9B36ABFEE9EE29E6AB5119458609E1816C108",
+          "Components/LiveSplit.RandomLayoutGenerator.dll": "3E170F2C4385F093F43A4703ADCF8FEF2D353DBD30313922CF955D32FFAA7875",
+          "Components/LiveSplit.RunPrediction.dll": "B5E838B36D79E5964FCE8ECA8758571021E75321793AE7622451445759342428",
           "Components/LiveSplit.ScriptableAutoSplit.dll": "E0BFDB626ADA566E34B24BCA0C6D0645E7B4CD9D85B69136C5F27CB7E4ED9E90",
-          "Components/LiveSplit.SegmentBestPossibleTime.dll": "22E169C5F3AD7B492706EBE151D0D3F1BF84AE7554D62D53237A6491625C26FA",
-          "Components/LiveSplit.SegmentPreviousBest.dll": "7CF5B1D973B6456F9B32192D2F3C5CD59AA05EE155F4E68B7396784ED242D37D",
-          "Components/LiveSplit.SegmentSumOfBest.dll": "B3E508F569EDBBF0D7E4237784C32BF149AA341E91D3E7929F94CA3F2FBF7609",
-          "Components/LiveSplit.SegmentedBPT.dll": "A048AEAB3DFAB3071B1CF0B96683963E8B101A6ACB328843F993BD02EC14DDC1",
-          "Components/LiveSplit.SegmentedBPTComparison.dll": "827584BF09A31EFD4C85E1104D2BFB85DE2649FE22ED409D6907ABC5A93146CD",
+          "Components/LiveSplit.SegmentBestPossibleTime.dll": "D18460E82AA105478B83FFDF7818DE64DEB909D06305B04F7CE41A8B63BFA265",
+          "Components/LiveSplit.SegmentPreviousBest.dll": "E3DF577E0EFC73B155A4FCD5AE846A044F49A0DFA5F980CF38AF01826EE71259",
+          "Components/LiveSplit.SegmentSumOfBest.dll": "63F3DBB5567CE3FDE532E255C0804F1DD28F03F004EE1178C89D61EA679256A7",
+          "Components/LiveSplit.SegmentedBPT.dll": "DD2C886832FDB56605705ECC41F61A3D044A05CCAD2F257379A27D690633DDAD",
+          "Components/LiveSplit.SegmentedBPTComparison.dll": "D3D9B11FC537A1557447B8F02B3473D4F5C79CEF4B8FCBA619820D8C37E8F452",
           "Components/LiveSplit.Server.dll": "C6896E515C9EC44031379573F2AA2760823BFFD753B71F3AF3FB822871F67702",
           "Components/LiveSplit.SessionAttemptSubsplits.dll": "54CE6D4272CD4CAA6E1AB643E34834746A3F039A40BCB3C208E9E76BFFFDD15B",
           "Components/LiveSplit.Sound.dll": "8088D0032DD1164ECA5F2CF16153D9FD8C87E2DB1E3EC3FA0BDFF55A97CDE280",
           "Components/LiveSplit.Splits.dll": "F383E43C09FCDD9179F2D7591E0FE4441960EAF03E437C46B1A3BA6EAC6631CF",
           "Components/LiveSplit.Subsplits.dll": "90FB5D849C6E6FEAFEF82ECE053CF43F53412487CBD6770D3EE0C9896B27FD2A",
           "Components/LiveSplit.Subsplits_Plus.dll": "92CBC5E742FCC3198154920B053C6FBF6248AA24BE72EFB24F2F4C642D8A3F41",
-          "Components/LiveSplit.SumOfBest.dll": "46B0EE075E867017E3CDE0AF443E1D4AE395269AB9650BF8163907D526B93480",
+          "Components/LiveSplit.SumOfBest.dll": "0AFDAE2E60FC51933FF15338F6553849DCAEE70FD6041D12FB25819581EE3CD6",
           "Components/LiveSplit.Text.dll": "A7C1F95E743384DA4B9211B320F981CB810CF59BFC76145FD51FDCBE65636933",
           "Components/LiveSplit.TheRun.dll": "F4CECD4A1699749D8D35A17215D96F9E316961C0A993B4D99AA8F37AFA4CD247",
-          "Components/LiveSplit.TheoryComparisonGenerator.dll": "17881A19508505AB8C9F55848F439CB1A2DC71134EE032F56F13D4A7216046BC",
+          "Components/LiveSplit.TheoryComparisonGenerator.dll": "B2238A861E25FF7334A5E6A77A5306FB4676742F825452E49ED41A957F9C4E09",
           "Components/LiveSplit.Timer.dll": "7E09E2B0230B5BB64E321E1E7D83AB4F9F33A857A4B2B649A9944EAEB31CDD80",
           "Components/LiveSplit.Title.dll": "3083B2684EF1402B1B9ABDD07B9AF510D1DD552A58E1F2C30A407BB092D50DA0",
           "Components/LiveSplit.TotalPlaytime.dll": "5B72F8F7C27777189B84CA1ECB5EB134051FBCC68432DBDAE6CF2948DC3F03B5",
           "Components/LiveSplit.Video.dll": "01EF4E3A354921165F067C47108E17204BBA06E22F63CAB725C0EEA89BC33957",
-          "Components/LiveSplit.WeegeeSeparator.dll": "3C3E378E9E2C39EFA5EA39D8E2D9226BB2E8F84B9A5B3475415579B6DD6D2A88",
+          "Components/LiveSplit.WeegeeSeparator.dll": "C8582D523A148202B465B5DBA1259DB970FA4A3819B28836BC3ACC80C9C92508",
           "Components/LiveSplit.WorldRecord.dll": "08A39429C0AC3845C28D881AA87421FBA6D6DBF4D7D2D9B3981ABBB33E95294D",
           "Components/LiveSplit.XCam.dll": "24B094830984AB958D8826FF102FEE718EB97A8CE930AF2C8361F18896538752",
           "Components/Microsoft.Web.WebView2.Core.dll": "406D5CC45417DDF6F69EA5CFA6748FEA19920EB6B3BBF80D65D927CE8EF1CB30",
@@ -729,13 +538,13 @@
           "LiveSplit.Core.dll": "4F2468050A509756E18C6359EAE3D490CA1F56D2D8BB727AC375FCF4F819766D",
           "LiveSplit.Core.dll.config": "F309AE592EB2E040D704CB8D3F6274EB6AC00550790351838D41ACEC089E32A4",
           "LiveSplit.LayerStore.dll": "EC81135F585315FE6667E54171CAA6558F25E7DCDA5E0912346FD55179335C69",
-          "LiveSplit.LayoutBrowser.dll": "3E8827C042DEC2D1F04FB5F864E60496FF3BBD3EE6A960B70B554B3A12C84D50",
+          "LiveSplit.LayoutBrowser.dll": "E9E99A97E252F9F7536F0718D4F50FB6EC0C5D063F7D921BCAE65EBF08F86262",
           "LiveSplit.LayoutPreview.exe": "486E040509F979B10EC414B00403E7FA9D28E88519E7268CFDAFB256B5CC8BFC",
           "LiveSplit.LayoutPreview.exe.config": "17D0049325DFC3D19B9224C7F03682CC23FD6A33ABFB88040921778A0FC12792",
           "LiveSplit.Register.exe": "6638E918444C3865BA5B547AD21B6B8EDDA3825C2A756ED0C1D8D7F740E3CBA8",
           "LiveSplit.Register.exe.config": "B89E78F3E43C48D7AD1CC6F4E713B6E4F2A8AB5B9A8B65F70F4E6AD62C8883C3",
           "LiveSplit.RenderFix.dll": "42D5FBB9EC8FB2E443ECD1E71807E2883DFCF9B1948E3C9E81E062D9F29A6538",
-          "LiveSplit.Routes.dll": "78274CCF0069BB9816A8CBD5CCF4C5F193045960DBD9A31179CA01E0E1B6EB8B",
+          "LiveSplit.Routes.dll": "B5FC09C162BD2D6AFCE2FBDE150A92830B633307B7B91E3A898139D170C8D10B",
           "LiveSplit.Subsplits.dll": "9E37055CA4A5D647D5B4455B0B3852BF4CBF6CD0FB1B488CE1A97DB3359D6C47",
           "LiveSplit.View.dll": "F4E48E3965C097772342B2064773A9ADCC13ABB93A4CA52855DBB5D59F00E904",
           "LiveSplit.exe": "4F9167D81B30EE87AFE12F87DDE858E129703712CD2F94B3B451DFB673B0F6C1",
@@ -784,8 +593,8 @@
           {
             "id": "livesplit-randomlayoutgenerator",
             "fileName": "LiveSplit.RandomLayoutGenerator.dll",
-            "version": "0.0.7",
-            "sha256": "F16817005E0FBE4E8179757B12C155BE0F75EFC2C81AB74FDCD13409AC7A01BB"
+            "version": "0.0.8",
+            "sha256": "3E170F2C4385F093F43A4703ADCF8FEF2D353DBD30313922CF955D32FFAA7875"
           },
           {
             "id": "livesplit-sessionattemptsubsplits",
@@ -806,13 +615,13 @@
           "LiveSplit.AutoSplitters.xml"
         ],
         "runtime": "",
-        "version": "1.0.68",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-183145-1cf9167d/livesplit-custom-LiveSplit-Custom-1.0.68.zip",
-        "fileName": "LiveSplit-Custom-1.0.68.zip",
-        "sha256": "86B164598B127A58248ABC54DABE3FC052834448DD6CBD5AF399AC9848AC3CD4",
-        "sizeBytes": 17169377,
+        "version": "1.0.69",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-custom-LiveSplit-Custom-1.0.69.zip",
+        "fileName": "LiveSplit-Custom-1.0.69.zip",
+        "sha256": "C9FC2F03424F7F21F31685F60D4116A955CF42D92B5B6793092CA22F2EB92175",
+        "sizeBytes": 17129382,
         "notes": "Detected local build 1.0.0. Review this release before publishing.",
-        "publishedAt": "2026-12-31T18:31:45.5769563+00:00",
+        "publishedAt": "2026-12-31T23:40:25.2877922+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -820,7 +629,7 @@
         "iconPng": "",
         "category": "Timing \u0026 splits",
         "shortName": "LiveSplit Custom",
-        "versionLabel": "1.0.68",
+        "versionLabel": "1.0.69",
         "summary": "Your custom LiveSplit core, with its components included. RPM checks for published updates automatically.",
         "features": [
           "Complete portable LiveSplit installation",
@@ -846,11 +655,11 @@
         "fileInventory": {
           "LiveSplit.Core.dll": "4F2468050A509756E18C6359EAE3D490CA1F56D2D8BB727AC375FCF4F819766D",
           "LiveSplit.LayerStore.dll": "EC81135F585315FE6667E54171CAA6558F25E7DCDA5E0912346FD55179335C69",
-          "LiveSplit.LayoutBrowser.dll": "3E8827C042DEC2D1F04FB5F864E60496FF3BBD3EE6A960B70B554B3A12C84D50",
+          "LiveSplit.LayoutBrowser.dll": "E9E99A97E252F9F7536F0718D4F50FB6EC0C5D063F7D921BCAE65EBF08F86262",
           "LiveSplit.LayoutPreview.exe": "486E040509F979B10EC414B00403E7FA9D28E88519E7268CFDAFB256B5CC8BFC",
           "LiveSplit.LayoutPreview.exe.config": "17D0049325DFC3D19B9224C7F03682CC23FD6A33ABFB88040921778A0FC12792",
           "LiveSplit.RenderFix.dll": "42D5FBB9EC8FB2E443ECD1E71807E2883DFCF9B1948E3C9E81E062D9F29A6538",
-          "LiveSplit.Routes.dll": "78274CCF0069BB9816A8CBD5CCF4C5F193045960DBD9A31179CA01E0E1B6EB8B",
+          "LiveSplit.Routes.dll": "B5FC09C162BD2D6AFCE2FBDE150A92830B633307B7B91E3A898139D170C8D10B",
           "LiveSplit.View.dll": "F4E48E3965C097772342B2064773A9ADCC13ABB93A4CA52855DBB5D59F00E904"
         },
         "bundledComponents": [],
@@ -866,13 +675,13 @@
           "LiveSplit.AutoSplitters.xml"
         ],
         "runtime": "",
-        "version": "1.0.53",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-183145-1cf9167d/livesplit-custom-core-LiveSplit-Custom-Core-1.0.53.zip",
-        "fileName": "LiveSplit-Custom-Core-1.0.53.zip",
-        "sha256": "9C27687817E633E0270E518714DF85A6A21AE8533393A6A47D7365572B3A9EB9",
-        "sizeBytes": 5995193,
+        "version": "1.0.54",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-custom-core-LiveSplit-Custom-Core-1.0.54.zip",
+        "fileName": "LiveSplit-Custom-Core-1.0.54.zip",
+        "sha256": "73FB9DB29D18E5C59678361E73530A1AC06CB1BF23ED31813EBE9C289A0525A2",
+        "sizeBytes": 5992366,
         "notes": "",
-        "publishedAt": "2026-12-31T18:31:45.64704+00:00",
+        "publishedAt": "2026-12-31T23:40:25.354012+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -880,7 +689,53 @@
         "iconPng": "",
         "category": "Timing \u0026 splits",
         "shortName": "",
-        "versionLabel": "1.0.53",
+        "versionLabel": "1.0.54",
+        "summary": "",
+        "features": [],
+        "setup": [],
+        "accent": "#CB5A36",
+        "mark": "LS"
+      }
+    },
+    {
+      "id": "livesplit-bettersubsplitlabels",
+      "name": "livesplit-bettersubsplitlabels",
+      "description": "Updates only the listed LiveSplit files; preserves your layouts, splits and settings.",
+      "kind": "liveSplitPlugin",
+      "groupId": "livesplit",
+      "release": {
+        "updateKind": "component",
+        "fileInventory": {
+          "Components/LiveSplit.BetterSubsplitLabels.dll": "FA5512C5A262DD51E1EAAE570E5182A9B1CA857F98BCF0233561EF7ACDC66FA2"
+        },
+        "bundledComponents": [],
+        "practice": null,
+        "format": "liveSplitOverlay",
+        "entryPoint": "",
+        "preservePaths": [
+          "settings.cfg",
+          "Splits",
+          "Layouts",
+          "Backups",
+          "Components/ACT.Settings.xml",
+          "LiveSplit.AutoSplitters.xml"
+        ],
+        "runtime": "",
+        "version": "0.0.1",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-bettersubsplitlabels-LiveSplit.BetterSubsplitLabels-0.0.1.zip",
+        "fileName": "LiveSplit.BetterSubsplitLabels-0.0.1.zip",
+        "sha256": "3CAC4DFFFFA722117EBABE623101A4D664446CA03DC3A06C77EF87E74404F82E",
+        "sizeBytes": 5470,
+        "notes": "",
+        "publishedAt": "2026-12-31T23:40:25.3576564+00:00",
+        "companionInstaller": null,
+        "encryption": null
+      },
+      "details": {
+        "iconPng": "",
+        "category": "Timing \u0026 splits",
+        "shortName": "",
+        "versionLabel": "0.0.1",
         "summary": "",
         "features": [],
         "setup": [],
@@ -897,7 +752,7 @@
       "release": {
         "updateKind": "component",
         "fileInventory": {
-          "Components/LiveSplit.BetterSubsplits.dll": "5F0587C0E12713A2973E159E8EC96C17208E8F170EFF6BA6D836CA75C06029B2"
+          "Components/LiveSplit.BetterSubsplits.dll": "524A64445D5F26F22E3EB91615B5A4DF223DBD0D7A5A2DD945709859679A0109"
         },
         "bundledComponents": [],
         "practice": null,
@@ -912,13 +767,13 @@
           "LiveSplit.AutoSplitters.xml"
         ],
         "runtime": "",
-        "version": "0.0.273",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-183145-1cf9167d/livesplit-bettersubsplits-LiveSplit.BetterSubsplits-0.0.273.zip",
-        "fileName": "LiveSplit.BetterSubsplits-0.0.273.zip",
-        "sha256": "D3D483D8CD655F28682C16CDE8464B5341AEE60F5A1109EDBE4C639368E72109",
-        "sizeBytes": 164057,
+        "version": "0.0.274",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-bettersubsplits-LiveSplit.BetterSubsplits-0.0.274.zip",
+        "fileName": "LiveSplit.BetterSubsplits-0.0.274.zip",
+        "sha256": "C72F19738A5525D2E1C850AC05B86196FC36ADCE587C0121BE0BCC92CE59E67A",
+        "sizeBytes": 124625,
         "notes": "Detected local build 0.0.208. Review this release before publishing.",
-        "publishedAt": "2026-12-31T18:31:45.6652755+00:00",
+        "publishedAt": "2026-12-31T23:40:25.3740467+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -926,7 +781,7 @@
         "iconPng": "",
         "category": "Timing \u0026 splits",
         "shortName": "Better Subsplits",
-        "versionLabel": "0.0.273",
+        "versionLabel": "0.0.274",
         "summary": "Displays your split list using the Better Subsplits component.",
         "features": [],
         "setup": [
@@ -947,7 +802,7 @@
       "release": {
         "updateKind": "component",
         "fileInventory": {
-          "Components/LiveSplit.PossibleTimeSave.dll": "F6E48EB2891F4C5C6F9810BA1FF653A89634581DD484EFE1A5CAEDA934E7BA31"
+          "Components/LiveSplit.PossibleTimeSave.dll": "DF798F3C40488D7E9D7E3524D7FB244DEEA37CE612BA58D4D7E8B6096319F99B"
         },
         "bundledComponents": [],
         "practice": null,
@@ -962,13 +817,13 @@
           "LiveSplit.AutoSplitters.xml"
         ],
         "runtime": "",
-        "version": "0.0.1",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-183145-1cf9167d/livesplit-possibletimesave-LiveSplit.PossibleTimeSave-0.0.1.zip",
-        "fileName": "LiveSplit.PossibleTimeSave-0.0.1.zip",
-        "sha256": "5BB2C61124C555B72AF07FC48EAA0A5A4810DDB5D6C3D702E92A1D4E00A4E6C0",
-        "sizeBytes": 14976,
+        "version": "0.0.2",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-possibletimesave-LiveSplit.PossibleTimeSave-0.0.2.zip",
+        "fileName": "LiveSplit.PossibleTimeSave-0.0.2.zip",
+        "sha256": "FE21CA7075D687A4FDF31E648ADCFE5ACDB7883748DA8F206116195E888D656E",
+        "sizeBytes": 17553,
         "notes": "",
-        "publishedAt": "2026-12-31T18:31:45.6805667+00:00",
+        "publishedAt": "2026-12-31T23:40:25.3877964+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -976,7 +831,7 @@
         "iconPng": "",
         "category": "Timing \u0026 splits",
         "shortName": "",
-        "versionLabel": "0.0.1",
+        "versionLabel": "0.0.2",
         "summary": "",
         "features": [],
         "setup": [],
@@ -993,7 +848,7 @@
       "release": {
         "updateKind": "component",
         "fileInventory": {
-          "Components/LiveSplit.PreviousSegment.dll": "CC12C4372C2FF4B907E55E5AC4B71B441F11D2EBB09709316D4BA19C8FCDD230"
+          "Components/LiveSplit.PreviousSegment.dll": "80C545B6B8F79D14246E19B5BBB2AD0534D9859EC5DCEE9833F20058250D5DF4"
         },
         "bundledComponents": [],
         "practice": null,
@@ -1008,13 +863,13 @@
           "LiveSplit.AutoSplitters.xml"
         ],
         "runtime": "",
-        "version": "0.0.5",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-183145-1cf9167d/livesplit-previoussegment-LiveSplit.PreviousSegment-0.0.5.zip",
-        "fileName": "LiveSplit.PreviousSegment-0.0.5.zip",
-        "sha256": "7D5C689A8B10E3FC4E4AB24EBF000CCDA46D4B8D23A79D0EA49E014AE97924EB",
-        "sizeBytes": 16897,
+        "version": "0.0.6",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-previoussegment-LiveSplit.PreviousSegment-0.0.6.zip",
+        "fileName": "LiveSplit.PreviousSegment-0.0.6.zip",
+        "sha256": "20AC1AD6D9D1ABA2B905C60BC8CFBDA9F4AEA81EB2CD3069FF3A9A1C0E6587B3",
+        "sizeBytes": 20799,
         "notes": "Canonical release: v001-v000-stable-layer-gold-delta. Imported checksum matches current-plugins.json.",
-        "publishedAt": "2026-12-31T18:31:45.695779+00:00",
+        "publishedAt": "2026-12-31T23:40:25.4009857+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -1022,7 +877,7 @@
         "iconPng": "",
         "category": "Timing \u0026 splits",
         "shortName": "Previous Segment",
-        "versionLabel": "0.0.5",
+        "versionLabel": "0.0.6",
         "summary": "Compares the previous segment with your selected comparison.",
         "features": [],
         "setup": [
@@ -1035,6 +890,56 @@
       }
     },
     {
+      "id": "livesplit-randomlayoutgenerator",
+      "name": "Random Layout Generator",
+      "description": "Generate a new visual theme for your LiveSplit layout.",
+      "kind": "liveSplitPlugin",
+      "groupId": "livesplit",
+      "release": {
+        "updateKind": "component",
+        "fileInventory": {
+          "Components/LiveSplit.RandomLayoutGenerator.dll": "3E170F2C4385F093F43A4703ADCF8FEF2D353DBD30313922CF955D32FFAA7875"
+        },
+        "bundledComponents": [],
+        "practice": null,
+        "format": "liveSplitOverlay",
+        "entryPoint": "",
+        "preservePaths": [
+          "settings.cfg",
+          "Splits",
+          "Layouts",
+          "Backups",
+          "Components/ACT.Settings.xml",
+          "LiveSplit.AutoSplitters.xml"
+        ],
+        "runtime": "",
+        "version": "0.0.8",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-randomlayoutgenerator-LiveSplit.RandomLayoutGenerator-0.0.8.zip",
+        "fileName": "LiveSplit.RandomLayoutGenerator-0.0.8.zip",
+        "sha256": "F56B791D29476EE3AB873E4FA4436B12CB65071D2205F5185A78ABEB696ADEE7",
+        "sizeBytes": 24126,
+        "notes": "Canonical release: v007-consistent-comparisons-unclipped-options. Imported checksum matches current-plugins.json.",
+        "publishedAt": "2026-12-31T23:40:25.4138405+00:00",
+        "companionInstaller": null,
+        "encryption": null
+      },
+      "details": {
+        "iconPng": "",
+        "category": "Layout \u0026 appearance",
+        "shortName": "Random Layout Generator",
+        "versionLabel": "0.0.8",
+        "summary": "Changes visual styling without changing splits, comparisons or timing behavior.",
+        "features": [],
+        "setup": [
+          "Close LiveSplit before installing or updating this component.",
+          "Choose the folder containing LiveSplit.exe in Settings. RAIP installs only this DLL into Components.",
+          "Add the component from the LiveSplit Edit Layout menu. Existing untracked DLLs are preserved; back them up before replacing them."
+        ],
+        "accent": "#66725B",
+        "mark": "RL"
+      }
+    },
+    {
       "id": "livesplit-runprediction",
       "name": "livesplit-runprediction",
       "description": "Updates only the listed LiveSplit files; preserves your layouts, splits and settings.",
@@ -1043,7 +948,53 @@
       "release": {
         "updateKind": "component",
         "fileInventory": {
-          "Components/LiveSplit.RunPrediction.dll": "9B38CD3EB1BFD1F9559D892C1FC9B36ABFEE9EE29E6AB5119458609E1816C108"
+          "Components/LiveSplit.RunPrediction.dll": "B5E838B36D79E5964FCE8ECA8758571021E75321793AE7622451445759342428"
+        },
+        "bundledComponents": [],
+        "practice": null,
+        "format": "liveSplitOverlay",
+        "entryPoint": "",
+        "preservePaths": [
+          "settings.cfg",
+          "Splits",
+          "Layouts",
+          "Backups",
+          "Components/ACT.Settings.xml",
+          "LiveSplit.AutoSplitters.xml"
+        ],
+        "runtime": "",
+        "version": "0.0.2",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-runprediction-LiveSplit.RunPrediction-0.0.2.zip",
+        "fileName": "LiveSplit.RunPrediction-0.0.2.zip",
+        "sha256": "1CF99B40B40D9FF259C30487E5358C6D10E79624A4ECF0CE5BA5DB9DB1A0522D",
+        "sizeBytes": 17518,
+        "notes": "",
+        "publishedAt": "2026-12-31T23:40:25.4268208+00:00",
+        "companionInstaller": null,
+        "encryption": null
+      },
+      "details": {
+        "iconPng": "",
+        "category": "Timing \u0026 splits",
+        "shortName": "",
+        "versionLabel": "0.0.2",
+        "summary": "",
+        "features": [],
+        "setup": [],
+        "accent": "#CB5A36",
+        "mark": "LS"
+      }
+    },
+    {
+      "id": "livesplit-segmentbestpossibletime",
+      "name": "livesplit-segmentbestpossibletime",
+      "description": "Updates only the listed LiveSplit files; preserves your layouts, splits and settings.",
+      "kind": "liveSplitPlugin",
+      "groupId": "livesplit",
+      "release": {
+        "updateKind": "component",
+        "fileInventory": {
+          "Components/LiveSplit.SegmentBestPossibleTime.dll": "D18460E82AA105478B83FFDF7818DE64DEB909D06305B04F7CE41A8B63BFA265"
         },
         "bundledComponents": [],
         "practice": null,
@@ -1059,12 +1010,108 @@
         ],
         "runtime": "",
         "version": "0.0.1",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-183145-1cf9167d/livesplit-runprediction-LiveSplit.RunPrediction-0.0.1.zip",
-        "fileName": "LiveSplit.RunPrediction-0.0.1.zip",
-        "sha256": "B4C8E31783C26EF0329981DA5976CE57228396C0BB448E6317B18A57DD1F588E",
-        "sizeBytes": 15331,
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-segmentbestpossibletime-LiveSplit.SegmentBestPossibleTime-0.0.1.zip",
+        "fileName": "LiveSplit.SegmentBestPossibleTime-0.0.1.zip",
+        "sha256": "FB27D9057E3DE015EE73C658A76C8E008EE8A6BA4208E8422285A4D823C63E9D",
+        "sizeBytes": 7079,
         "notes": "",
-        "publishedAt": "2026-12-31T18:31:45.7085496+00:00",
+        "publishedAt": "2026-12-31T23:40:25.4306956+00:00",
+        "companionInstaller": null,
+        "encryption": null
+      },
+      "details": {
+        "iconPng": "",
+        "category": "Timing \u0026 splits",
+        "shortName": "",
+        "versionLabel": "0.0.1",
+        "summary": "",
+        "features": [],
+        "setup": [],
+        "accent": "#CB5A36",
+        "mark": "LS"
+      }
+    },
+    {
+      "id": "livesplit-segmentedbpt",
+      "name": "Segmented BPT",
+      "description": "A custom segmented best-possible-time component.",
+      "kind": "liveSplitPlugin",
+      "groupId": "livesplit",
+      "release": {
+        "updateKind": "component",
+        "fileInventory": {
+          "Components/LiveSplit.SegmentedBPT.dll": "DD2C886832FDB56605705ECC41F61A3D044A05CCAD2F257379A27D690633DDAD"
+        },
+        "bundledComponents": [],
+        "practice": null,
+        "format": "liveSplitOverlay",
+        "entryPoint": "",
+        "preservePaths": [
+          "settings.cfg",
+          "Splits",
+          "Layouts",
+          "Backups",
+          "Components/ACT.Settings.xml",
+          "LiveSplit.AutoSplitters.xml"
+        ],
+        "runtime": "",
+        "version": "0.0.7",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-segmentedbpt-LiveSplit.SegmentedBPT-0.0.7.zip",
+        "fileName": "LiveSplit.SegmentedBPT-0.0.7.zip",
+        "sha256": "AC72B6FFDBCF5BEB3735390F0BC92AD3B3F890C772D33D2DB91F9C965E8F8819",
+        "sizeBytes": 27842,
+        "notes": "Canonical release: v005-fix-popout-open-and-clipping. Imported checksum matches current-plugins.json.",
+        "publishedAt": "2026-12-31T23:40:25.4470225+00:00",
+        "companionInstaller": null,
+        "encryption": null
+      },
+      "details": {
+        "iconPng": "",
+        "category": "Timing \u0026 splits",
+        "shortName": "Segmented BPT",
+        "versionLabel": "0.0.7",
+        "summary": "Includes the pop-out and clipping fixes from its latest release.",
+        "features": [],
+        "setup": [
+          "Close LiveSplit before installing or updating this component.",
+          "Choose the folder containing LiveSplit.exe in Settings. RAIP installs only this DLL into Components.",
+          "Add the component from the LiveSplit Edit Layout menu. Existing untracked DLLs are preserved; back them up before replacing them."
+        ],
+        "accent": "#66725B",
+        "mark": "BP"
+      }
+    },
+    {
+      "id": "livesplit-segmentedbptcomparison",
+      "name": "livesplit-segmentedbptcomparison",
+      "description": "Updates only the listed LiveSplit files; preserves your layouts, splits and settings.",
+      "kind": "liveSplitPlugin",
+      "groupId": "livesplit",
+      "release": {
+        "updateKind": "component",
+        "fileInventory": {
+          "Components/LiveSplit.SegmentedBPTComparison.dll": "D3D9B11FC537A1557447B8F02B3473D4F5C79CEF4B8FCBA619820D8C37E8F452"
+        },
+        "bundledComponents": [],
+        "practice": null,
+        "format": "liveSplitOverlay",
+        "entryPoint": "",
+        "preservePaths": [
+          "settings.cfg",
+          "Splits",
+          "Layouts",
+          "Backups",
+          "Components/ACT.Settings.xml",
+          "LiveSplit.AutoSplitters.xml"
+        ],
+        "runtime": "",
+        "version": "0.0.1",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-segmentedbptcomparison-LiveSplit.SegmentedBPTComparison-0.0.1.zip",
+        "fileName": "LiveSplit.SegmentedBPTComparison-0.0.1.zip",
+        "sha256": "1D88B1BFE8AD59B403C638C9DC3B9ACD5F3AD887ED18D97FDF4A74C2CDC1EB7C",
+        "sizeBytes": 7061,
+        "notes": "",
+        "publishedAt": "2026-12-31T23:40:25.4501413+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -1089,7 +1136,7 @@
       "release": {
         "updateKind": "component",
         "fileInventory": {
-          "Components/LiveSplit.SegmentPreviousBest.dll": "7CF5B1D973B6456F9B32192D2F3C5CD59AA05EE155F4E68B7396784ED242D37D"
+          "Components/LiveSplit.SegmentPreviousBest.dll": "E3DF577E0EFC73B155A4FCD5AE846A044F49A0DFA5F980CF38AF01826EE71259"
         },
         "bundledComponents": [],
         "practice": null,
@@ -1104,13 +1151,13 @@
           "LiveSplit.AutoSplitters.xml"
         ],
         "runtime": "",
-        "version": "0.0.3",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-183145-1cf9167d/livesplit-segmentpreviousbest-LiveSplit.SegmentPreviousBest-0.0.3.zip",
-        "fileName": "LiveSplit.SegmentPreviousBest-0.0.3.zip",
-        "sha256": "ED07AC59E6177A588438887003DEB8B7EBBBE4D3F7CD5C2F5DE94279DE658DF1",
-        "sizeBytes": 14658,
+        "version": "0.0.4",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-segmentpreviousbest-LiveSplit.SegmentPreviousBest-0.0.4.zip",
+        "fileName": "LiveSplit.SegmentPreviousBest-0.0.4.zip",
+        "sha256": "B398DADDBF3C6A1338D3AE3481A4905678B1778D5FB24B798594EE7F543100DA",
+        "sizeBytes": 7084,
         "notes": "",
-        "publishedAt": "2026-12-31T18:31:45.7230149+00:00",
+        "publishedAt": "2026-12-31T23:40:25.4639643+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -1118,7 +1165,53 @@
         "iconPng": "",
         "category": "Timing \u0026 splits",
         "shortName": "",
-        "versionLabel": "0.0.3",
+        "versionLabel": "0.0.4",
+        "summary": "",
+        "features": [],
+        "setup": [],
+        "accent": "#CB5A36",
+        "mark": "LS"
+      }
+    },
+    {
+      "id": "livesplit-segmentsumofbest",
+      "name": "livesplit-segmentsumofbest",
+      "description": "Updates only the listed LiveSplit files; preserves your layouts, splits and settings.",
+      "kind": "liveSplitPlugin",
+      "groupId": "livesplit",
+      "release": {
+        "updateKind": "component",
+        "fileInventory": {
+          "Components/LiveSplit.SegmentSumOfBest.dll": "63F3DBB5567CE3FDE532E255C0804F1DD28F03F004EE1178C89D61EA679256A7"
+        },
+        "bundledComponents": [],
+        "practice": null,
+        "format": "liveSplitOverlay",
+        "entryPoint": "",
+        "preservePaths": [
+          "settings.cfg",
+          "Splits",
+          "Layouts",
+          "Backups",
+          "Components/ACT.Settings.xml",
+          "LiveSplit.AutoSplitters.xml"
+        ],
+        "runtime": "",
+        "version": "0.0.1",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-segmentsumofbest-LiveSplit.SegmentSumOfBest-0.0.1.zip",
+        "fileName": "LiveSplit.SegmentSumOfBest-0.0.1.zip",
+        "sha256": "ECCD94A8B4E425B1AF91A0AA830BA654DB140737396C798D030CB668A56F6AC0",
+        "sizeBytes": 10214,
+        "notes": "",
+        "publishedAt": "2026-12-31T23:40:25.477035+00:00",
+        "companionInstaller": null,
+        "encryption": null
+      },
+      "details": {
+        "iconPng": "",
+        "category": "Timing \u0026 splits",
+        "shortName": "",
+        "versionLabel": "0.0.1",
         "summary": "",
         "features": [],
         "setup": [],
@@ -1135,7 +1228,7 @@
       "release": {
         "updateKind": "component",
         "fileInventory": {
-          "Components/LiveSplit.SumOfBest.dll": "46B0EE075E867017E3CDE0AF443E1D4AE395269AB9650BF8163907D526B93480"
+          "Components/LiveSplit.SumOfBest.dll": "0AFDAE2E60FC51933FF15338F6553849DCAEE70FD6041D12FB25819581EE3CD6"
         },
         "bundledComponents": [],
         "practice": null,
@@ -1150,13 +1243,13 @@
           "LiveSplit.AutoSplitters.xml"
         ],
         "runtime": "",
-        "version": "0.0.1",
-        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-183145-1cf9167d/livesplit-sumofbest-LiveSplit.SumOfBest-0.0.1.zip",
-        "fileName": "LiveSplit.SumOfBest-0.0.1.zip",
-        "sha256": "189A46E3D381DA6784D13DDFEA85FCFA4632316898EB5CC1E12804A011187877",
-        "sizeBytes": 14249,
+        "version": "0.0.2",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-sumofbest-LiveSplit.SumOfBest-0.0.2.zip",
+        "fileName": "LiveSplit.SumOfBest-0.0.2.zip",
+        "sha256": "B0E4229DD7B9D230A51D8582A0BE73DBC6018064662C5FB83C943E7433A92A7F",
+        "sizeBytes": 16705,
         "notes": "",
-        "publishedAt": "2026-12-31T18:31:45.7427416+00:00",
+        "publishedAt": "2026-12-31T23:40:25.4901605+00:00",
         "companionInstaller": null,
         "encryption": null
       },
@@ -1164,12 +1257,112 @@
         "iconPng": "",
         "category": "Timing \u0026 splits",
         "shortName": "",
-        "versionLabel": "0.0.1",
+        "versionLabel": "0.0.2",
         "summary": "",
         "features": [],
         "setup": [],
         "accent": "#CB5A36",
         "mark": "LS"
+      }
+    },
+    {
+      "id": "livesplit-theorycomparisongenerator",
+      "name": "Theory Comparison Generator",
+      "description": "Build theory comparisons for your split file.",
+      "kind": "liveSplitPlugin",
+      "groupId": "livesplit",
+      "release": {
+        "updateKind": "component",
+        "fileInventory": {
+          "Components/LiveSplit.TheoryComparisonGenerator.dll": "B2238A861E25FF7334A5E6A77A5306FB4676742F825452E49ED41A957F9C4E09"
+        },
+        "bundledComponents": [],
+        "practice": null,
+        "format": "liveSplitOverlay",
+        "entryPoint": "",
+        "preservePaths": [
+          "settings.cfg",
+          "Splits",
+          "Layouts",
+          "Backups",
+          "Components/ACT.Settings.xml",
+          "LiveSplit.AutoSplitters.xml"
+        ],
+        "runtime": "",
+        "version": "0.0.3",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-theorycomparisongenerator-LiveSplit.TheoryComparisonGenerator-0.0.3.zip",
+        "fileName": "LiveSplit.TheoryComparisonGenerator-0.0.3.zip",
+        "sha256": "290D4996DBA156B468012317EAF402BC79B017182E5AC7AD44C705416CBC91FB",
+        "sizeBytes": 28746,
+        "notes": "Canonical release: v001-even-allocation-button. Imported checksum matches current-plugins.json.",
+        "publishedAt": "2026-12-31T23:40:25.5102911+00:00",
+        "companionInstaller": null,
+        "encryption": null
+      },
+      "details": {
+        "iconPng": "",
+        "category": "Timing \u0026 splits",
+        "shortName": "Theory Comparison Generator",
+        "versionLabel": "0.0.3",
+        "summary": "Latest release includes the even-allocation button.",
+        "features": [],
+        "setup": [
+          "Close LiveSplit before installing or updating this component.",
+          "Choose the folder containing LiveSplit.exe in Settings. RAIP installs only this DLL into Components.",
+          "Add the component from the LiveSplit Edit Layout menu. Existing untracked DLLs are preserved; back them up before replacing them."
+        ],
+        "accent": "#66725B",
+        "mark": "TC"
+      }
+    },
+    {
+      "id": "livesplit-weegeeseparator",
+      "name": "Weegee Separator",
+      "description": "An animated separator for your LiveSplit layout.",
+      "kind": "liveSplitPlugin",
+      "groupId": "livesplit",
+      "release": {
+        "updateKind": "component",
+        "fileInventory": {
+          "Components/LiveSplit.WeegeeSeparator.dll": "C8582D523A148202B465B5DBA1259DB970FA4A3819B28836BC3ACC80C9C92508"
+        },
+        "bundledComponents": [],
+        "practice": null,
+        "format": "liveSplitOverlay",
+        "entryPoint": "",
+        "preservePaths": [
+          "settings.cfg",
+          "Splits",
+          "Layouts",
+          "Backups",
+          "Components/ACT.Settings.xml",
+          "LiveSplit.AutoSplitters.xml"
+        ],
+        "runtime": "",
+        "version": "0.0.18",
+        "url": "https://github.com/Rynnoo/rpm-releases/releases/download/rpm-20261231-234025-9fd62269/livesplit-weegeeseparator-LiveSplit.WeegeeSeparator-0.0.18.zip",
+        "fileName": "LiveSplit.WeegeeSeparator-0.0.18.zip",
+        "sha256": "3356A60237C00E0BC0494C474C04A41298410A99C2D1243CE067BCAAF10D4F42",
+        "sizeBytes": 14198,
+        "notes": "Canonical release: v016-v015-cross-component-phase-sync. Imported checksum matches current-plugins.json.",
+        "publishedAt": "2026-12-31T23:40:25.5261792+00:00",
+        "companionInstaller": null,
+        "encryption": null
+      },
+      "details": {
+        "iconPng": "",
+        "category": "Layout \u0026 appearance",
+        "shortName": "Weegee Separator",
+        "versionLabel": "0.0.18",
+        "summary": "Gradient, wave and outline options, with cross-component phase synchronization.",
+        "features": [],
+        "setup": [
+          "Close LiveSplit before installing or updating this component.",
+          "Choose the folder containing LiveSplit.exe in Settings. RAIP installs only this DLL into Components.",
+          "Add the component from the LiveSplit Edit Layout menu. Existing untracked DLLs are preserved; back them up before replacing them."
+        ],
+        "accent": "#66725B",
+        "mark": "WS"
       }
     }
   ],
